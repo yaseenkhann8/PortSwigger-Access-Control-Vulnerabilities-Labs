@@ -21,17 +21,17 @@ crawlers but often accidentally reveals hidden/sensitive
 paths developers didn't want indexed):
 
 ### Step 1 — robots.txt revealing the hidden path
-![robots.txt disclosure](./screenshots/lab01-robots.txt.png)
+![robots.txt exposing /administrator-panel](../screenshots/lab01-robots.txt.png)
 
 2. The disallowed path itself was the clue — navigated
    directly to it: /administrator-panel
    ### Step 2 — Accessed admin panel without authorization
-![Admin panel access](./screenshots/lab01-admin-panel.png)
+![Unprotected admin panel showing users](../screenshots/lab01-admin-panel.png)
 
 3.Lab Solved
 
 ### Step 3 — Lab solved confirmation
-![Lab solved](./screenshots/lab01-solved.png)
+![Lab 01 solved after deleting carlos](../screenshots/lab01-solved.png)
 ---
 
 ## Exploitation
