@@ -12,7 +12,7 @@ Hands-on write-ups, recon methodologies, exploitation steps, and remediation not
 | # | Lab Title | Difficulty | Technique / Vulnerability Type | Write-Up |
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | Unprotected admin functionality | Apprentice | Vertical Access Control (`robots.txt`) | [View Write-Up](./access-control-vulnerabilities/Lab-01-Unprotected-Admin-Functionality.md) |
-| 02 | Unprotected admin functionality with unpredictable URL | Apprentice | Vertical Access Control (JS Analysis) | *In Progress* |
+| 02 | Unprotected admin functionality with unpredictable URL | Apprentice | Vertical Access Control (JS Analysis) | [View Write-Up](./access-control-vulnerabilities/Lab-02-Unprotected-Admin-Unpredictable-URL.md) |
 | 03 | User role controlled by request parameter | Apprentice | Vertical Access Control (Cookie Manipulation) | *Pending* |
 | 04 | User role can be modified in user profile | Apprentice | Vertical Access Control (JSON Parameter) | *Pending* |
 | 05 | User ID controlled by request parameter | Apprentice | Horizontal Access Control (IDOR) | *Pending* |
